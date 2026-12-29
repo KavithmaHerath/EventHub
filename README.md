@@ -1,7 +1,7 @@
 # 🎟️ EventHub – Smart Event Management & Discovery Platform
 
 <p align="center"> 
-  <img src="images/eventhub.png" alt="EventHub" width="100%">
+  <img src="images/event.png" alt="EventHub" width="100%">
 </p>
 
 ## 📌 Overview
